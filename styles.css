@@ -1,0 +1,38 @@
+/* 页面整体设置 */
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+    background-color: #cce5ff; /* 淡蓝色背景 */
+}
+
+/* 标题样式 */
+#main-title {
+    color: #2c3e50;
+    text-align: center;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+/* 介绍性段落样式 */
+.intro-text {
+    color: #34495e;
+    font-size: 18px;
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* 链接样式 */
+a {
+    color: #e74c3c;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #c0392b;
+    text-decoration: underline;
+}
+    

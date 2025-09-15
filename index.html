@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个网站</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <h1 id="main-title">欢迎来到我的网站</h1>
+    <p class="intro-text">这是一个介绍性的段落，我们将用CSS来美化它。</p>
+    <p>这是另一个普通的段落。</p>
+    <a href="https://www.bilibili.com/">这是一个链接到哔哩哔哩的链接</a>
+
+    <script>
+        // 当页面加载完成后执行
+        document.addEventListener('DOMContentLoaded', function() {
+            // 获取标题元素
+            const title = document.getElementById('main-title');
+            
+            // 为标题添加点击事件
+            title.addEventListener('click', function() {
+                // 随机改变标题颜色
+                const colors = ['#e74c3c', '#3498db', '#2ecc71', '#f39c12', '#9b59b6'];
+                const randomColor = colors[Math.floor(Math.random() * colors.length)];
+                title.style.color = randomColor;
+            });
+            
+            // 获取所有段落元素
+            const paragraphs = document.querySelectorAll('p');
+            
+            // 为每个段落添加鼠标悬停效果
+            paragraphs.forEach(function(paragraph, index) {
+                paragraph.addEventListener('mouseover', function() {
+                    this.style.backgroundColor = '#e3f2fd';
+                });
+                
+                paragraph.addEventListener('mouseout', function() {
+                    // 只恢复介绍性段落的背景色
+                    if (this.classList.contains('intro-text')) {
+                        this.style.backgroundColor = '#f8f9fa';
+                    } else {
+                        this.style.backgroundColor = '';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+    
